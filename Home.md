@@ -5,7 +5,7 @@ Welcome to the CSS-in-JS-in-HTML wiki!
 # [CSS-in-JS-in-HTML v1.0](https://github.com/ulyssear/css-in-js-in-html)
 ### CSS-in-JS without CSS and JS
 
-CSS-in-JS-in-HTML is a JavaScript library that permits you to apply CSS properties via HTML attributes with new features to design your dynamic HTML elements, created and maintained by [Ulysse ARNAUD](https://github.com/ulyssear).
+_TO DO_
 
 Stay up to date with the latest release on GitHub:
 [ulyssear/css-in-js-in-html](https://github.com/ulyssear/css-in-js-in-html).
@@ -16,7 +16,7 @@ Stay up to date with the latest release on GitHub:
 - Full details: [LICENSE file](https://github.com/ulyssear/css-in-js-in-html/blob/master/LICENSE)
 
 ## Changelog
-- v1.0.0 - Initial release
+_No accurate changelog, the library is updated with fixes before adding new features._
 
 ## Contributing
 
