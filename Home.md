@@ -2,7 +2,7 @@
 
 Welcome to the CSS-in-JS-in-HTML wiki!
 
-# [CSS-in-JS-in-HTML v1.0](https://github.com/ulyssear/css-in-js-in-html)
+# [CSS-in-JS-in-HTML v0.1.4](https://github.com/ulyssear/css-in-js-in-html)
 ### CSS-in-JS without CSS and JS
 
 _TO DO_
