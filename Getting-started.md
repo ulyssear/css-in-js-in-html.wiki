@@ -13,13 +13,19 @@
 4. How to update
 5. Uninstall
 	1. Quick uninstall
+		1. Used with CDN
+		2. Installed with Node.js
 	2. Best practices before uninstallation 
+
 
 ## 1. Introduction
 
-__TO DO__
+__Français__:
+CSS-in-JS-in-HTML est une librairie permettant l'application de styles CSS à travers l'attribut class des éléments HTML. Cette méthode d'application de styles permet la manipulation des styles à travers des événements, des requêtes de médias, ou encore via la sélection multiple d'éléments. Plusieurs syntaxes co-existentent, donnant ainsi la possibilité d'optimiser la taille finale d'une page HTML, accélérant ainsi son chargement !
 
-CSS-in-JS-in-HTML est une librairie permettant l'application de styles CSS à travers l'attribut class des éléments HTML. Cette méthode d'application de styles permet la manipulation des styles à travers des événements, des media queries, ou encore via la sélection multiple d'éléments. Plusieurs syntaxes co-existentent, donnant ainsi la possibilité d'optimiser la taille finale d'une page HTML, accélérant ainsi son chargement !
+__English__:
+CSS-in-JS-in-HTML is a library which permits to apply CSS styles through the class attributes of the HTML elements. This method of styles application permits the styles manipulation via events, media queries, or through the multiple elements selection.
+Various syntaxes are existant, which gives us a new way to optimize HTML files and speed up the loading time thus.
 
 ## 2. Installation
 
